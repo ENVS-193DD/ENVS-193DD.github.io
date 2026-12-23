@@ -15,7 +15,7 @@ At minimum, you need to have read through and completed tasks 1-8 (modifications
 :::
 
 :::{.callout-note title="What if I'm using the virtual machine?"}
-Start with steps 1 and 2 in the resource on [using the virtual machine](https://envs-193dd.github.io/resources/virtual-machine).  
+Start with steps 1 and 2 in the resource on [using the virtual machine](https://envs-193dd.github.io/resources/virtual-machine.html).  
 
 Then, come back here and complete task 5.
 
