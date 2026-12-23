@@ -21,6 +21,10 @@ The one con is that you do need to be connected to the internet. But compared to
 
 Basically, if you're having any issues with your versions of R, RStudio, or Quarto, try running your code on the virtual machine.
 
+:::{.callout-note title="Don't get tripped up by the file names!"}
+This is the same set up tutorial used in ENVS 126. Anywhere there's a reference to ENVS 126, replace that in your mind with ENVS 193DD!
+:::
+
 ## 1. Logging in and opening things up
 
 Once you open up the [virtual machine](https://envs-193dd.jhub.college.ucsb.edu/), you'll be asked to log in. Use your UCSB email to do that. You should then get a screen that looks like this:
@@ -36,7 +40,7 @@ You should then see a screen that looks exactly like an RStudio screen!
 
 If you're opening this up for the first time, do task 5 in the Getting set up guide called "Change your settings": [Change your settings](https://envs-193dd.github.io/assignments/getting-set-up#task-5.-change-your-settings).  
 
-Additionally, you'll want to set up a new folder for your ENVS 126 materials. Make a new folder called `ENVS-126` by clicking on the "Folder" button in the Files tab in the bottom right.  
+Additionally, you'll want to set up a new folder for your ENVS 193DD materials. Make a new folder called `ENVS-193DD` by clicking on the "Folder" button in the Files tab in the bottom right.  
 
 ![](/resources/images/virtual-machine/02_new-folder.png)
 
@@ -44,7 +48,7 @@ Additionally, you'll want to set up a new folder for your ENVS 126 materials. Ma
 
 Download the zipped file of workshop materials from Canvas. Keep the folder **zipped**.
 
-In the virtual machine, click on your `ENVS-126` folder.
+In the virtual machine, click on your `ENVS-193DD` folder.
 
 Hit the Upload button (yellow arrow pointing up against a white paper). You should see a window that looks like this:
 

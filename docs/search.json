@@ -67,14 +67,14 @@
     "href": "resources/virtual-machine.html",
     "title": "Using the virtual machine",
     "section": "",
-    "text": "For this class, we have a virtual machine: it allows you to run R and RStudio in a browser (e.g. Google Chrome, Safari, Firefox). Find the virtual machine here!\nThe benefits of using the virtual machine are plenty:\n\nyou don’t have to download R, RStudio, and Quarto\n\nthe versions of all the software you need are updated\n\nthe packages you need for the class are already installed\n\nyou can download everything you’ve worked on\n\nand more!\nThe one con is that you do need to be connected to the internet. But compared to the benefits, this is hopefully not a major hurdle.\nBasically, if you’re having any issues with your versions of R, RStudio, or Quarto, try running your code on the virtual machine."
+    "text": "For this class, we have a virtual machine: it allows you to run R and RStudio in a browser (e.g. Google Chrome, Safari, Firefox). Find the virtual machine here!\nThe benefits of using the virtual machine are plenty:\n\nyou don’t have to download R, RStudio, and Quarto\n\nthe versions of all the software you need are updated\n\nthe packages you need for the class are already installed\n\nyou can download everything you’ve worked on\n\nand more!\nThe one con is that you do need to be connected to the internet. But compared to the benefits, this is hopefully not a major hurdle.\nBasically, if you’re having any issues with your versions of R, RStudio, or Quarto, try running your code on the virtual machine.\n\n\n\n\n\n\nDon’t get tripped up by the file names!\n\n\n\nThis is the same set up tutorial used in ENVS 126. Anywhere there’s a reference to ENVS 126, replace that in your mind with ENVS 193DD!"
   },
   {
     "objectID": "resources/virtual-machine.html#what-is-the-virtual-machine",
     "href": "resources/virtual-machine.html#what-is-the-virtual-machine",
     "title": "Using the virtual machine",
     "section": "",
-    "text": "For this class, we have a virtual machine: it allows you to run R and RStudio in a browser (e.g. Google Chrome, Safari, Firefox). Find the virtual machine here!\nThe benefits of using the virtual machine are plenty:\n\nyou don’t have to download R, RStudio, and Quarto\n\nthe versions of all the software you need are updated\n\nthe packages you need for the class are already installed\n\nyou can download everything you’ve worked on\n\nand more!\nThe one con is that you do need to be connected to the internet. But compared to the benefits, this is hopefully not a major hurdle.\nBasically, if you’re having any issues with your versions of R, RStudio, or Quarto, try running your code on the virtual machine."
+    "text": "For this class, we have a virtual machine: it allows you to run R and RStudio in a browser (e.g. Google Chrome, Safari, Firefox). Find the virtual machine here!\nThe benefits of using the virtual machine are plenty:\n\nyou don’t have to download R, RStudio, and Quarto\n\nthe versions of all the software you need are updated\n\nthe packages you need for the class are already installed\n\nyou can download everything you’ve worked on\n\nand more!\nThe one con is that you do need to be connected to the internet. But compared to the benefits, this is hopefully not a major hurdle.\nBasically, if you’re having any issues with your versions of R, RStudio, or Quarto, try running your code on the virtual machine.\n\n\n\n\n\n\nDon’t get tripped up by the file names!\n\n\n\nThis is the same set up tutorial used in ENVS 126. Anywhere there’s a reference to ENVS 126, replace that in your mind with ENVS 193DD!"
   },
   {
     "objectID": "resources/virtual-machine.html#logging-in-and-opening-things-up",
@@ -88,14 +88,14 @@
     "href": "resources/virtual-machine.html#setting-up",
     "title": "Using the virtual machine",
     "section": "2. Setting up",
-    "text": "2. Setting up\nIf you’re opening this up for the first time, do task 5 in the Getting set up guide called “Change your settings”: Change your settings.\nAdditionally, you’ll want to set up a new folder for your ENVS 126 materials. Make a new folder called ENVS-126 by clicking on the “Folder” button in the Files tab in the bottom right."
+    "text": "2. Setting up\nIf you’re opening this up for the first time, do task 5 in the Getting set up guide called “Change your settings”: Change your settings.\nAdditionally, you’ll want to set up a new folder for your ENVS 193DD materials. Make a new folder called ENVS-193DD by clicking on the “Folder” button in the Files tab in the bottom right."
   },
   {
     "objectID": "resources/virtual-machine.html#getting-files-into-the-machine",
     "href": "resources/virtual-machine.html#getting-files-into-the-machine",
     "title": "Using the virtual machine",
     "section": "3. Getting files into the machine",
-    "text": "3. Getting files into the machine\nDownload the zipped file of workshop materials from Canvas. Keep the folder zipped.\nIn the virtual machine, click on your ENVS-126 folder.\nHit the Upload button (yellow arrow pointing up against a white paper). You should see a window that looks like this:\n\nHit Choose file and select the .zip file.\nThe machine will automatically unzip the file and create a new folder with all the file contents."
+    "text": "3. Getting files into the machine\nDownload the zipped file of workshop materials from Canvas. Keep the folder zipped.\nIn the virtual machine, click on your ENVS-193DD folder.\nHit the Upload button (yellow arrow pointing up against a white paper). You should see a window that looks like this:\n\nHit Choose file and select the .zip file.\nThe machine will automatically unzip the file and create a new folder with all the file contents."
   },
   {
     "objectID": "resources/virtual-machine.html#creating-and-using-rprojects",

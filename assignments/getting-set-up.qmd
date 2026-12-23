@@ -8,6 +8,10 @@ categories: [set up]
 
 In this class, we’ll be using R and RStudio to code all our work. Walk through these steps to make sure you have both programs on your computer and that everything is working properly. You need to make sure all tasks are completed before class on Thursday.   
 
+:::{.callout-note title="Don't get tripped up by the file names!"}
+This is the same set up tutorial used in ENVS 126. Anywhere there's a reference to ENVS 126, replace that in your mind with ENVS 193DD!
+:::
+
 :::{.callout-important title="Do these set up steps as soon as possible!"}
 At minimum, you need to have read through and completed tasks 1-8 (modifications for the virtual machine below). If you want to submit the optional check-in for An to verify that you've done things correctly, you can do task 9 and submit your screenshots on Canvas.  
 
